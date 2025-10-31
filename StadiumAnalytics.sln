@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StadiumAnalytics", "StadiumAnalytics.csproj", "{B20A7735-8CD2-429B-B7D3-B922DF52E96E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B20A7735-8CD2-429B-B7D3-B922DF52E96E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B20A7735-8CD2-429B-B7D3-B922DF52E96E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B20A7735-8CD2-429B-B7D3-B922DF52E96E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B20A7735-8CD2-429B-B7D3-B922DF52E96E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1540FC28-D77B-4F31-B262-2B69714726BF}
+	EndGlobalSection
+EndGlobal
